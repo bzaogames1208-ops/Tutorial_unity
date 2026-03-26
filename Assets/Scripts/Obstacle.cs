@@ -1,5 +1,6 @@
 using UnityEngine;
-
+// testando o commit 
+int testeCommit = 0;
 public class Obstacle : MonoBehaviour
 {
     public float minSize = 0.5f;
